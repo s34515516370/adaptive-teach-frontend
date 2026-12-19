@@ -1,0 +1,41 @@
+Adaptive Teach Frontend
+Copyright 2026 The adaptive-teach-frontend Authors
+
+This repository contains the public frontend and design documentation of the
+Adaptive Teach Station project. It is licensed under the Apache License,
+Version 2.0 (see LICENSE).
+
+The frontend depends on third-party open-source packages. Their licenses and
+copyright notices remain in effect. The authoritative dependency graph and
+resolved versions are recorded in web/package-lock.json; the license review is
+recorded in docs/OSS-ADOPTION.md.
+
+Major direct dependencies include:
+
+  React, React DOM, React Router                 MIT
+  Ant Design, @ant-design/icons,
+  @ant-design/pro-components,
+  @ant-design/v5-patch-for-react-19              MIT
+  TanStack Query                                 MIT
+  oidc-client-ts                                 Apache-2.0
+  react-oidc-context                             MIT
+  react-pdf                                      MIT
+  react-markdown, remark-gfm                     MIT
+  docx                                           MIT
+  docx-preview                                   Apache-2.0
+  pptxgenjs                                      MIT
+  xlsx (SheetJS Community Edition)               Apache-2.0
+  three                                          MIT
+  @dimforge/rapier3d-compat                      Apache-2.0
+  tesseract.js, tesseract.js-core                 Apache-2.0
+  @tesseract.js-data/chi_sim,
+  @tesseract.js-data/eng                         MIT
+  fuse.js                                        Apache-2.0
+  fflate                                         MIT
+  mp4-muxer                                      MIT
+  zod                                            MIT
+  dayjs                                          MIT
+  cmdk                                           MIT
+
+This NOTICE is informational and does not modify the Apache License. Refer to
+each package's own LICENSE file for the complete terms.

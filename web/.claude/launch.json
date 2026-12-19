@@ -1,0 +1,15 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "kb-web",
+      "url": "http://localhost:5173",
+      "port": 5173
+    },
+    {
+      "name": "admin-web",
+      "url": "http://localhost:5174",
+      "port": 5174
+    }
+  ]
+}

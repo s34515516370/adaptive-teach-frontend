@@ -1,0 +1,25 @@
+{
+  "name": "edu-kb-web",
+  "private": true,
+  "version": "0.5.0",
+  "workspaces": [
+    "shared",
+    "kb-web",
+    "admin-web"
+  ],
+  "scripts": {
+    "dev:kb": "npm run dev --workspace kb-web",
+    "dev:admin": "npm run dev --workspace admin-web",
+    "build": "npm run build --workspace kb-web && npm run build --workspace admin-web",
+    "typecheck": "tsc --noEmit -p kb-web/tsconfig.json && tsc --noEmit -p admin-web/tsconfig.json",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7",
+    "vitest": "^5.1.2"
+  }
+}

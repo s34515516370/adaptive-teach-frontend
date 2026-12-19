@@ -1,0 +1,35 @@
+# 依赖与构建产物
+node_modules/
+web/node_modules/
+web/*/node_modules/
+dist/
+web/*/dist/
+*.tsbuildinfo
+
+# OCR 运行时资产由 web/scripts/copy-ocr-assets.mjs 在 predev/prebuild 生成
+web/kb-web/public/tesseract/
+
+# 本地配置与密钥（示例文件除外）
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+
+# 工作区数据与数据库
+teaching/
+*.db
+*.db-wal
+*.db-shm
+
+# 编辑器与系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
